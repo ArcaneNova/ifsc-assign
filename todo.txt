@@ -1,0 +1,35 @@
+Thank you for your interest in our job opening. As a next step, we are expecting you to complete a short assignment.
+
+Assignment:
+
+Build a service that provides IFSC code details via an API.
+
+
+Requirements:
+
+Develop an API endpoint that accepts an IFSC code and returns its details.
+
+Use the IFSC detail API (example: https://ifsc.razorpay.com/HDFC0CAGSBK) to fetch bank details.
+
+You can store the fetched details in a database of your choice.
+
+Implement smart data retrieval:
+
+If IFSC details exist in the internal database and were updated within the last X days (should be configurable), return from the database.
+
+If the details are outdated, fetch the latest information from the external API and update the database.
+
+Add caching with Redis for a short TTL to reduce response times.
+
+Ensure the system is extensible to support fetching IFSC details from additional APIs beyond Razorpay.
+
+
+Tech Stack:
+
+Backend: Node.js, TypeScript, NestJS/Express
+
+Database: MongoDB, MySQL
+
+ORM/ODM: Mongoose, Sequelize
+
+Cache: Redis
